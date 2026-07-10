@@ -1,0 +1,19 @@
+{
+  "name": "Quarkus Java 17",
+  "image": "mcr.microsoft.com/vscode/devcontainers/java:17-bullseye",
+  "features": {
+    "ghcr.io/devcontainers/features/maven:1": {
+      "version": "latest"
+    }
+  },
+  "forwardPorts": [8080],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "redhat.vscode-quarkus"
+      ]
+    }
+  },
+  "postCreateCommand": "java -version && mvn -version"
+}
